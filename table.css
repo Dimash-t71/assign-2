@@ -2,6 +2,23 @@
   text-align: center;
   color: #333;
 }
+.navbar {
+  background: #333;
+  overflow: hidden;
+}
+
+.navbar a {
+  float: left;
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 14px 16px;
+}
+
+.navbar a:hover {
+  background: #ddd;
+  color: black;
+}
 
 table {
   width: 60%;

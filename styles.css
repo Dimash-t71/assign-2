@@ -10,6 +10,23 @@ body {
   text-align: center;
   padding: 20px;
 }
+.navbar {
+  background: #333;
+  overflow: hidden;
+}
+
+.navbar a {
+  float: left;
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 14px 16px;
+}
+
+.navbar a:hover {
+  background: #ddd;
+  color: black;
+}
 
 .content {
   max-width: 800px;
